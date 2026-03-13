@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<products>
+
+    <product>
+        <id>6</id>
+        <name>Guitarra Eléctrica Stratocaster Squier</name>
+        <price>6999.00</price>
+        <imageUrl>https://images.unsplash.com/photo-1516924962500-2b4b3b99ea02?w=800</imageUrl>
+        <category>Guitarras Eléctricas</category>
+        <description>Guitarra eléctrica tipo Stratocaster ideal para principiantes e intermedios, cuerpo de álamo y mástil de arce.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>7</id>
+        <name>Guitarra Acústica Folk 41"</name>
+        <price>2999.00</price>
+        <imageUrl>https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=800</imageUrl>
+        <category>Guitarras Acústicas</category>
+        <description>Guitarra acústica de cuerpo completo con tapa de abeto, ideal para principiantes y práctica diaria.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>8</id>
+        <name>Guitarra Clásica de Cedro 39"</name>
+        <price>1899.00</price>
+        <imageUrl>https://images.unsplash.com/photo-1525201548942-d8732f6617a0?w=800</imageUrl>
+        <category>Guitarras Clásicas</category>
+        <description>Guitarra de cuerdas de nylon con tapa de cedro, perfecta para música clásica y flamenco.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>9</id>
+        <name>Afinador Clip Cromático TC Electronic</name>
+        <price>349.00</price>
+        <imageUrl>https://down-mx.img.susercontent.com/file/sg-11134301-7rdwo-lxt6qw4m5rnw61</imageUrl>
+        <category>Accesorios</category>
+        <description>Afinador de clip de alta precisión compatible con guitarra, bajo, ukulele y otros instrumentos de cuerda.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>10</id>
+        <name>Amplificador de Práctica 15W</name>
+        <price>2499.00</price>
+        <imageUrl>https://www.mitzu.com/media/iopt/catalog/product/cache/d696844ae02fa3e1b32fa9e48434d6e5/image/230730c1a/mini-amplificador-de-2-canales-500-w-bluetoothr-puerto-usb.webp</imageUrl>
+        <category>Amplificadores</category>
+        <description>Amplificador compacto de 15 watts con control de ganancia, bajos, medios y agudos. Ideal para práctica en casa.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>11</id>
+        <name>Set de Cuerdas para Guitarra Eléctrica (.009-.042)</name>
+        <price>189.00</price>
+        <imageUrl>https://i5.walmartimages.com/asr/f4f09556-69d7-424e-9687-0b15e295b602.02aee3f2cc2003a2b65ad0447cc36635.jpeg?odnHeight=612odnWidth=612odnBg=FFFFFF</imageUrl>
+        <category>Cuerdas</category>
+        <description>Set de 6 cuerdas de níquel calibre 9-42 para guitarra eléctrica, mayor durabilidad y tono brillante.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>12</id>
+        <name>Capo Universal para Guitarra</name>
+        <price>149.00</price>
+        <imageUrl>https://down-mx.img.susercontent.com/file/sg-11134201-7qve2-lhg0i32dmafm77</imageUrl>
+        <category>Accesorios</category>
+        <description>Cejilla de aleación de aluminio con mecanismo de muelle para cambio rápido de tonalidad.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>13</id>
+        <name>Pedal de Distorsión Boss DS-1</name>
+        <price>1299.00</price>
+        <imageUrl>https://gamamusic.com/cdn/shop/files/DS1W-1.jpg?v=1708127056width=1000</imageUrl>
+        <category>Pedales y Efectos</category>
+        <description>Pedal de distorsión clásico con controles de tono, nivel y distorsión. Compatible con cualquier guitarra eléctrica.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>14</id>
+        <name>Correa para Guitarra de Cuero Ajustable</name>
+        <price>399.00</price>
+        <imageUrl>https://eusica.mx/product/image/mediumlarge/18A0145.jpg</imageUrl>
+        <category>Accesorios</category>
+        <description>Correa de cuero genuino ajustable de 100 a 150 cm, compatible con guitarras eléctricas y acústicas.</description>
+        <inStock>true</inStock>
+    </product>
+
+    <product>
+        <id>15</id>
+        <name>Pack de Plumillas Variadas (12 pzas)</name>
+        <price>89.00</price>
+        <imageUrl>https://stratusmusicstore.com.mx/cdn/shop/files/7520521_1500x_jpg.webp?v=1705089022</imageUrl>
+        <category>Accesorios</category>
+        <description>Set de 12 plumillas en distintos calibres (thin, medium, heavy) para explorar diferentes estilos de toque.</description>
+        <inStock>true</inStock>
+    </product>
+
+</products>
